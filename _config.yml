@@ -1,0 +1,37 @@
+title: Your Name | Copilot Studio & Power Platform
+description: >-
+  Notes, patterns, and deep dives on building agents with Microsoft Copilot Studio
+  and the Power Platform.
+author: Your Name
+email: you@example.com
+baseurl: ""
+url: "https://yourusername.github.io"
+
+# Social links (edit or remove)
+linkedin_username: your-linkedin-handle
+github_username: yourusername
+twitter_username: your-x-handle
+
+# Build settings
+markdown: kramdown
+permalink: /:year/:month/:day/:title/
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+# Pagination (optional, requires jekyll-paginate)
+paginate: 10
+paginate_path: "/page:num/"
+
+defaults:
+  - scope:
+      path: ""
+      type: "posts"
+    values:
+      layout: "post"
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
